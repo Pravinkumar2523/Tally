@@ -12,19 +12,19 @@ export default function App() {
 
   const fetchData = async () => {
     setLoading(true);
-    const xml = `
+const xml = `
 <ENVELOPE>
-<HEADER>
-<TALLYREQUEST>Export Data</TALLYREQUEST>
-</HEADER>
-<BODY>
-<EXPORTDATA>
-<REQUESTDESC>
-<REPORTNAME>Ledger</REPORTNAME>
-</REQUESTDESC>
-</EXPORTDATA>
-</BODY>
-</ENVELOPE>
+    <HEADER>
+      <TALLYREQUEST>Export Data</TALLYREQUEST>
+    </HEADER>
+    <BODY>
+      <EXPORTDATA>
+        <REQUESTDESC>
+          <REPORTNAME>Ledger</REPORTNAME>
+        </REQUESTDESC>
+      </EXPORTDATA>
+    </BODY>
+  </ENVELOPE>
 `;
     try {
       const response = await axios.post('/api/tally-data', xml, {

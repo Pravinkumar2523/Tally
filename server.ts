@@ -11,7 +11,7 @@ async function startServer() {
 
   // API route to proxy Tally requests
   app.post("/api/tally-data", async (req, res) => {
-    const tallyUrl = process.env.TALLY_URL;
+    const tallyUrl = "http://localhost:9000/";
     if (!tallyUrl) {
       return res.status(500).json({ error: "TALLY_URL environment variable is not set" });
     }
