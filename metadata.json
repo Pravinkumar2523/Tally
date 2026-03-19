@@ -1,0 +1,5 @@
+{
+  "name": "Tally Data Explorer",
+  "description": "A dashboard to fetch and view data from a local Tally server.",
+  "requestFramePermissions": []
+}
